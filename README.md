@@ -5,7 +5,7 @@ See details in [Organization.md](https://github.com/yxsongfred/PolyArith/blob/ma
 ## Requirements
 See details in [requirements.txt](https://github.com/yxsongfred/PolyArith/blob/main/requirements.txt)
 ## Usage
-To run the code, you can refer to example scripts in [run.sh](https://github.com/yxsongfred/PolyArith/blob/main/Organization.md)
+To run the code, you can refer to example scripts in [run.sh](https://github.com/yxsongfred/PolyArith/blob/main/run.sh)
 ## Datasets
 Preview them in JSONL format in [Science Data Bank](https://www.scidb.cn/en/s/FJnYFj)
 ## Related academic fruits
